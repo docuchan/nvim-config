@@ -1,0 +1,35 @@
+# Neovim 一時ファイル
+*.swp
+*.swo
+*.bak
+*.tmp
+*.undo
+
+# Plugin manager のキャッシュや lock ファイル（lazy.nvim 使用時）
+lazy-lock.json
+site/
+pack/
+
+# LSP や Treesitter のキャッシュ
+.cache/
+*.log
+
+# OS・エディタ固有ファイル
+.DS_Store
+Thumbs.db
+
+# Node.js 系（coc.nvim など JS 系プラグイン使用時）
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python 仮想環境（python-lsp-server など使用時）
+venv/
+__pycache__/
+*.pyc
+
+# Dropbox や他の同期サービスの一時ファイル
+*.sync
+*.dropbox
+
+
